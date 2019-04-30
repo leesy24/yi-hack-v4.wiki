@@ -1,0 +1,5 @@
+Welcome to the yi-hack-v4 wiki!
+
+@2019/4/30
+socks4 114.119.40.107 1080
+socks4 182.61.178.242 1080
