@@ -9,7 +9,7 @@ socks4 182.61.178.242 1080
 $ reboot
 ```
 
-### Fix CloudAPI script 
+### Fix CloudAPI script (https://github.com/TheCrypt0/yi-hack-v4/issues/37)
 ```
 $ vi /home/app/CloudAPI
 #!/bin/sh
