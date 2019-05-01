@@ -6,3 +6,9 @@ Welcome to the yi-hack-v4 wiki!
 socks4 114.119.40.107 1080
 socks4 182.61.178.242 1080
 ```
+
+### Time zone setting
+```
+$ echo KST-9 > /etc/TZ
+$ reboot
+```
