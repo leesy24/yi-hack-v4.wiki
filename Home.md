@@ -34,9 +34,6 @@ get_config()
 	grep $1 $YI_HACK_V4_PREFIX/$CONF_FILE | cut -d "=" -f2
 }
 
-# Log parameters forwared to cloudAPI_real
-echo "$@" >> /tmp/cloudAPI_real_parameters.log
-                
 if [ "$4" == "https://api.xiaoyi.com/v4/ipc/check_did" ]; then
 	echo '{"allow":true,"code":"20000"}'
 elif [[ $(get_config PROXYCHAINSNG) == "yes" ]] ; then
