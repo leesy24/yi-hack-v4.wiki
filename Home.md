@@ -2,7 +2,14 @@ Welcome to the yi-hack-v4 wiki!
 
 ### Proxy setting @2019/4/30
 ```
-$ vi /home/yi-hack-v4/etc/proxychains.conf 
+$ vi /home/yi-hack-v4/etc/proxychains.conf
+random_chain
+
+chain_len = 1
+
+tcp_read_time_out 15000
+tcp_connect_time_out 8000
+
 [ProxyList]
 socks4 114.119.40.107 1080
 socks4 182.61.178.242 1080
