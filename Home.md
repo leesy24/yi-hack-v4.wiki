@@ -9,13 +9,7 @@ socks4 182.61.178.242 1080
 $ reboot
 ```
 
-### Time zone setting
-```
-$ echo KST-9 > /etc/TZ
-$ reboot
-```
-
-### Fix 
+### Fix CloudAPI script 
 ```
 $ vi /home/app/CloudAPI
 #!/bin/sh
